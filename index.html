@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ni reine ni bête</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed: gothic folk horror, Mira's dry humour in the copy
+   IDEA the "Petit guide de survie à Belladonia", a small field guide printed in the kingdom
+   PICTURE night lake under the manor, white hornbeams, drifting mist, two pale eyes between the trunks
+   COLOUR the cover's night navy, snow white, cold mist blue
+   TYPE Cormorant Garamond (the cover's lettering) + EB Garamond
+   LAYOUT laptop: scene full-bleed, title in the empty sky top-left; below 1000px: title, then scene */
+:root{color-scheme:dark;--night:#0b1129;--moss:#141c40;--line:#2c3a6a;--mist:#e7ebf4;--sage:#aab4d2;--ink:#111833;--ink2:#3e4a72;--accent:#24336e;--disp:"Cormorant Garamond",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--night);color:var(--mist);font:17px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--disp);font-weight:500;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(36px,4.4vw,52px)}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(56px,7vw,104px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--mist);color:var(--ink);font:600 17px/1 "EB Garamond",Georgia,serif;text-decoration:none;border:1px solid var(--mist);transition:background .2s,color .2s}
+.btn:hover{background:#fff}
+.btn.ghost{background:transparent;color:var(--mist)}
+.btn.ghost:hover{background:rgba(227,233,225,.1)}
+:focus-visible{outline:2px solid var(--mist);outline-offset:3px}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.head p{color:var(--sage);font-size:18px;max-width:46ch}
+@media(max-width:760px){.head{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding:10px max(5vw,16px);background:rgba(9,14,36,.92);border-bottom:1px solid rgba(44,58,106,.7)}
+.mark{font-family:var(--disp);font-weight:600;font-size:24px;text-decoration:none;white-space:nowrap}
+.nav nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.nav nav a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 10px;color:var(--sage);text-decoration:none;font-size:16px;border-radius:6px}
+.nav nav a:hover{color:var(--mist)}
+.nav nav a.go{color:var(--mist);font-weight:600}
+@media(max-width:760px){.nav nav{width:100%;margin-inline:-10px}}
+</style>
+<header class="nav">
+<a class="mark" href="#top">Ni reine ni bête</a>
+<nav aria-label="Sections du site">
+<a href="#roman">Le roman</a><a href="#conseils">Conseils</a><a href="#personnages">Personnages</a><a href="#belladonia">Belladonia</a><a href="#extrait">Extrait</a><a href="#autrice">L’autrice</a><a class="go" href="https://glyphea.com/works/2658" rel="noopener">Lire sur Glyphea</a>
+</nav>
+</header>
+
+<style>
+.hero{position:relative;display:grid;min-height:min(calc(100svh - 64px),860px);background:#0b1230;overflow:hidden}
+.scene{position:absolute;inset:0}
+.scene svg{display:block;width:100%;height:100%}
+.hero-txt{position:relative;z-index:1;align-self:start;max-width:min(580px,46vw);padding:clamp(48px,9vh,96px) 0 48px max(5vw,16px);display:grid;gap:18px}
+.hero h1{font-size:clamp(64px,7.6vw,112px);letter-spacing:-.015em}
+.sub{font-family:var(--disp);font-weight:500;font-size:clamp(24px,2.4vw,31px);color:var(--mist)}
+.tag{font-size:19px;color:var(--sage);max-width:34ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+.f1{animation:drift 48s ease-in-out infinite alternate}
+.f2{animation:drift2 64s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(-110px)}}
+@keyframes drift2{to{transform:translateX(90px)}}
+@media(max-width:999px){.hero{min-height:0}.hero-txt{max-width:640px;padding-right:max(5vw,16px);padding-bottom:8px}.scene{position:relative;height:clamp(340px,62vw,520px)}}
+</style>
+<section class="hero" id="top">
+<div class="hero-txt">
+<h1>Ni reine ni bête</h1>
+<p class="sub">Petit guide de survie à Belladonia</p>
+<p class="tag">Un roman de dark fantasy, raconté par une princesse qui aurait préféré être une carpe.</p>
+<div class="cta"><a class="btn" href="https://glyphea.com/works/2658" rel="noopener">Lire sur Glyphea</a><a class="btn ghost" href="#extrait">Lire le prologue</a></div>
+</div>
+<div class="scene">
+<svg viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1031"/><stop offset=".6" stop-color="#1b2759"/><stop offset="1" stop-color="#3a4877"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#dfe5f4" stop-opacity=".32"/><stop offset="1" stop-color="#dfe5f4" stop-opacity="0"/></radialGradient>
+<radialGradient id="fog"><stop offset="0" stop-color="#d6ddef" stop-opacity=".34"/><stop offset=".6" stop-color="#d6ddef" stop-opacity=".12"/><stop offset="1" stop-color="#d6ddef" stop-opacity="0"/></radialGradient>
+<linearGradient id="bark" x1="0" x2="1"><stop offset="0" stop-color="#6f7ba0"/><stop offset=".45" stop-color="#b9c2dc"/><stop offset="1" stop-color="#eff2f9"/></linearGradient>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2856"/><stop offset="1" stop-color="#070b1f"/></linearGradient>
+<path id="fir" d="M0 -120L-12 -92L-5 -93L-20 -62L-9 -63L-28 -26L-11 -27L-36 8H36L11 -27L28 -26L9 -63L20 -62L5 -93L12 -92Z"/>
+<g id="tree">
+<g fill="none" stroke="#c3cbe2" stroke-linecap="round"><path d="M-4 -300C30 -360 60 -392 96 -462" stroke-width="7"/><path d="M60 -392C72 -414 76 -436 70 -458" stroke-width="3"/><path d="M2 -470C-30 -520 -56 -560 -90 -612" stroke-width="5"/><path d="M-56 -560C-68 -582 -66 -602 -58 -624" stroke-width="3"/><path d="M0 -600C18 -640 34 -668 60 -724" stroke-width="4"/></g>
+<path d="M-16 0C-12 -110 -26 -210 -10 -330C2 -430 -14 -540 -2 -700L6 -700C-2 -540 16 -430 8 -330C-6 -210 12 -110 18 0Z" fill="url(#bark)"/>
+<path d="M-6 -70l3 -40M4 -160l2 -46M-8 -250l3 -34M2 -420l-2 -40" stroke="#7c88aa" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+</defs>
+<rect width="1440" height="900" fill="url(#sky)"/>
+<circle cx="1270" cy="170" r="240" fill="url(#glow)"/>
+<circle cx="1270" cy="170" r="56" fill="#eef1f8"/>
+<g fill="#d3d9ea"><circle cx="1252" cy="158" r="10"/><circle cx="1288" cy="188" r="7"/><circle cx="1284" cy="146" r="5"/></g>
+<g fill="none" stroke="#060a1f" stroke-width="3" stroke-linecap="round"><path d="M1150 118q8-7 16 0q8-7 16 0"/><path d="M1196 92q6-5 12 0q6-5 12 0"/><path d="M1238 66q7-6 14 0q7-6 14 0"/><path d="M1108 150q6-5 12 0q6-5 12 0"/><path d="M1320 104q5-4 10 0q5-4 10 0"/></g>
+<path d="M0 640C200 600 380 636 560 612C720 592 840 606 960 590C1120 570 1300 600 1440 586V760H0Z" fill="#1d2a58"/>
+<g fill="#c7d0e6" opacity=".5"><use href="#fir" transform="translate(40 704) scale(0.8)"/><use href="#fir" transform="translate(96 712) scale(1)"/><use href="#fir" transform="translate(170 700) scale(0.7)"/><use href="#fir" transform="translate(238 714) scale(0.95)"/><use href="#fir" transform="translate(330 706) scale(0.75)"/><use href="#fir" transform="translate(410 716) scale(1.05)"/><use href="#fir" transform="translate(492 704) scale(0.7)"/><use href="#fir" transform="translate(570 712) scale(0.9)"/><use href="#fir" transform="translate(660 702) scale(0.8)"/><use href="#fir" transform="translate(740 712) scale(0.7)"/></g>
+<g opacity=".3"><use href="#tree" transform="translate(840 650) scale(.4)"/><use href="#tree" transform="translate(1212 640) scale(.5)"/><use href="#tree" transform="translate(1262 656) scale(-.44 .44)"/></g>
+<g class="f1"><ellipse cx="420" cy="664" rx="470" ry="58" fill="url(#fog)"/><ellipse cx="980" cy="612" rx="360" ry="46" fill="url(#fog)"/><ellipse cx="1400" cy="652" rx="300" ry="52" fill="url(#fog)"/></g>
+<path d="M640 724C760 644 860 584 1000 570C1130 560 1260 594 1440 644V780H640Z" fill="#141e47"/>
+<g fill="#0c1336">
+<rect x="900" y="450" width="200" height="126"/><path d="M890 452L1000 392L1110 452Z"/>
+<rect x="866" y="350" width="46" height="226"/><path d="M858 352L889 246L920 352Z"/>
+<rect x="1088" y="318" width="52" height="258"/><path d="M1080 320L1114 200L1148 320Z"/>
+<rect x="986" y="356" width="28" height="46"/><path d="M980 358L1000 304L1020 358Z"/><rect x="1048" y="404" width="12" height="36"/>
+<path d="M866 360c-8-1-14 3-16 9 5-1 10 0 16-2zM1140 328c8-1 14 3 16 9-5-1-10 0-16-2zM892 456c-7 0-12 4-13 9 5-1 9-1 13-3zM1108 456c7 0 12 4 13 9-5-1-9-1-13-3z"/>
+</g>
+<path d="M889 246v-16M1114 200v-18M1000 304v-12" stroke="#0c1336" stroke-width="3"/>
+<path d="M912 352V576M1140 320V576M1000 392L1110 452M889 246L920 352M1114 200L1148 320M1000 304L1020 358" fill="none" stroke="#3a4b84" stroke-width="2"/>
+<g><rect x="880" y="382" width="8" height="16" rx="4" fill="#d4dbef"/><rect x="1104" y="352" width="9" height="18" rx="4.5" fill="#9fb0dc"/><rect x="1118" y="414" width="9" height="18" rx="4.5" fill="#d4dbef"/><rect x="924" y="488" width="10" height="22" rx="5" fill="#d4dbef"/><rect x="958" y="488" width="10" height="22" rx="5" fill="#b9c6ea"/><rect x="1032" y="488" width="10" height="22" rx="5" fill="#d4dbef"/><rect x="1066" y="488" width="10" height="22" rx="5" fill="#d4dbef" opacity=".55"/><path d="M990 576v-28a10 10 0 0 1 20 0v28z" fill="#2a3463"/></g>
+<g fill="#d5dcee" opacity=".75"><path d="M960 430c-6-6-12-4-10 2 2 4 7 3 10-2 3 5 8 6 10 2 2-6-4-8-10-2z"/><path d="M1052 410c-5-5-10-3-8 2 2 3 6 2 8-2 2 4 6 5 8 2 2-5-3-7-8-2z"/><path d="M1158 366c-5-5-10-3-8 2 2 3 6 2 8-2 2 4 6 5 8 2 2-5-3-7-8-2z"/></g>
+<path d="M1060 744C1180 756 1320 762 1440 752V900H1120Z" fill="#0f1739"/>
+<path d="M1298 762C1296 724 1306 694 1320 680C1328 654 1348 642 1364 652C1378 662 1382 692 1378 722C1376 742 1380 754 1382 764Z" fill="#04071a" opacity=".92"/>
+<g fill="#f1f4fb"><ellipse cx="1342" cy="670" rx="4" ry="2.2"/><ellipse cx="1358" cy="670" rx="4" ry="2.2"/></g>
+<use href="#tree" transform="translate(1176 772) scale(.8)" opacity=".85"/>
+<use href="#tree" transform="translate(1310 808) scale(1.05)"/>
+<use href="#tree" transform="translate(1408 838) scale(-1.2 1.2)"/>
+<path d="M0 726C240 708 560 716 860 730C1000 738 1080 760 1120 800C1146 836 1158 866 1166 900H0Z" fill="url(#water)"/>
+<path d="M0 726C240 708 560 716 860 730C1000 738 1080 760 1120 800" fill="none" stroke="#3a4b84" stroke-width="2"/>
+<g stroke="#e3e8f5" stroke-linecap="round"><path d="M620 760h90" stroke-width="2.5" opacity=".3"/><path d="M700 784h60" stroke-width="2" opacity=".22"/><path d="M560 806h110" stroke-width="2" opacity=".16"/><path d="M760 830h70" stroke-width="2" opacity=".14"/></g>
+<g fill="#223063"><path d="M240 800a34 9 0 1 0 1 0l-10 8z"/><path d="M330 834a26 7 0 1 0 1 0l-8 6z"/><path d="M150 852a30 8 0 1 0 1 0l-9 7z"/><path d="M500 792a22 6 0 1 0 1 0l-7 5z"/></g>
+<g stroke="#3a4b84" stroke-width="2.5" stroke-linecap="round" fill="none"><path d="M1060 790c-4-30-2-50 6-70"/><path d="M1074 796c0-26 4-44 12-60"/><path d="M1046 800c-6-22-8-36-4-52"/><path d="M30 760c2-24 0-40-8-56"/><path d="M44 764c4-20 10-34 18-44"/></g>
+<g class="f2"><ellipse cx="300" cy="776" rx="420" ry="40" fill="url(#fog)"/><ellipse cx="900" cy="796" rx="380" ry="36" fill="url(#fog)"/><ellipse cx="1340" cy="826" rx="320" ry="50" fill="url(#fog)"/></g>
+</svg>
+</div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(36px,6vw,88px);align-items:center}
+.blurb{display:grid;gap:18px;max-width:62ch}
+.blurb h2{margin-bottom:6px}
+.lede{font-family:var(--disp);font-style:italic;font-weight:500;font-size:clamp(24px,2.4vw,29px);line-height:1.28}
+.side{display:grid;justify-items:center;gap:32px}
+.cover{display:block;width:min(320px,76vw);height:auto;aspect-ratio:760/1054;border-radius:3px;box-shadow:12px 14px 0 #050920}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 28px;margin:0;width:100%;max-width:380px}
+.facts dt{font-size:14px;color:var(--sage)}
+.facts dd{margin:0;font-size:17px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="roman">
+<div class="wrap two">
+<div class="blurb">
+<h2>Le roman</h2>
+<p class="lede">Je m’appelle Mira. Je suis princesse de Belladonia et, la plupart du temps, je préfère la compagnie des carpes à celle de la cour.</p>
+<p>Le soir de l’équinoxe, pendant que le royaume fête la fin de la guerre, une lavandière est retrouvée déchiquetée dans le parc du manoir. La même nuit, Clairval s’embrase. Et au nord, près de Valgrise, des enfants disparaissent dans le brouillard.</p>
+<p>Officiellement, il ne se passe rien. Officieusement, quelque chose rôde dans les bois, ma belle-mère console les témoins un peu trop bien, et tout le monde me ment avec beaucoup de politesse.</p>
+<p>Alors j’ai commencé à prendre des notes. Pour survivre. Ou au moins pour que la prochaine idiote qui s’aventure dans les bois ait de meilleurs conseils que moi.</p>
+</div>
+<div class="side">
+<img class="cover" src="couverture.jpg" width="760" height="1054" alt="Couverture de Ni reine ni bête, Petit guide de survie à Belladonia, par A. B. Nouh : deux silhouettes, une jeune femme aux cheveux bouclés et une figure encapuchonnée, devant un manoir gothique pris dans la brume et des sapins enneigés.">
+<dl class="facts">
+<div><dt>Genre</dt><dd>Dark fantasy gothique</dd></div>
+<div><dt>Public</dt><dd>Jeunes adultes</dd></div>
+<div><dt>Narration</dt><dd>Mira, à la première personne</dd></div>
+<div><dt>Statut</dt><dd>En cours d’écriture</dd></div>
+</dl>
+<a class="btn" href="https://glyphea.com/works/2658" rel="noopener">Lire sur Glyphea</a>
+</div>
+</div>
+</section>
+
+<style>
+.conseils{background:var(--moss)}
+.deck{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 14px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.card{flex:0 0 min(440px,84%);scroll-snap-align:start;min-height:320px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:28px 30px;background:var(--mist);color:var(--ink);border-radius:4px;box-shadow:inset 0 0 0 1px #c6cee3,inset 0 0 0 7px var(--mist),inset 0 0 0 8px #c6cee3}
+.num{font:500 clamp(56px,6vw,76px)/1 var(--disp);color:var(--accent)}
+.txt{font:italic 500 clamp(26px,2.6vw,32px)/1.2 var(--disp);text-wrap:balance}
+.ch{font-size:15px;color:var(--ink2)}
+.ctrl{display:flex;align-items:center;gap:16px;margin-top:20px}
+.ctrl button{width:48px;height:48px;border-radius:50%;border:1px solid var(--sage);background:transparent;color:var(--mist);display:grid;place-items:center;cursor:pointer}
+.ctrl button:hover{background:rgba(227,233,225,.1)}
+.ctrl svg{width:20px;height:20px}
+#count{font-size:17px;color:var(--sage);font-variant-numeric:tabular-nums;white-space:nowrap}
+</style>
+<section class="band conseils" id="conseils">
+<div class="wrap">
+<div class="head"><h2>Les conseils de Mira</h2><p>Chaque chapitre s’ouvre sur l’un d’eux. Ils arrivent toujours un peu trop tard.</p></div>
+<div class="deck" id="deck" tabindex="0" aria-label="Les conseils, à faire défiler avec les flèches">
+<article class="card"><p class="num">n° 1</p><p class="txt">Si quelque chose est assez gros pour secouer les arbres, enfuis-toi.</p><p class="ch">Chapitre 1</p></article>
+<article class="card"><p class="num">n° 2</p><p class="txt">Pourtant, on t’avait bien dit de ne pas chasser les papillunes.</p><p class="ch">Chapitre 2</p></article>
+<article class="card"><p class="num">n° 3</p><p class="txt">Les balades de nuit nuisent grandement à votre espérance de vie.</p><p class="ch">Chapitre 3</p></article>
+<article class="card"><p class="num">n° 4</p><p class="txt">Si un cadavre dérange tes invités, déplace plutôt les invités.</p><p class="ch">Chapitre 4</p></article>
+<article class="card"><p class="num">n° 5</p><p class="txt">Reste toujours bien éloigné des torches allumées.</p><p class="ch">Chapitre 5</p></article>
+<article class="card"><p class="num">n° 6</p><p class="txt">Un mot de passe oublié est un très mauvais début de soirée.</p><p class="ch">Chapitre 6</p></article>
+<article class="card"><p class="num">n° 7</p><p class="txt">Si ton commandant fuit à la vue du sang, change de commandant.</p><p class="ch">Chapitre 7</p></article>
+<article class="card"><p class="num">n° 8</p><p class="txt">Ne jamais sous-estimer les dégâts qu’un coude mal placé peut provoquer.</p><p class="ch">Chapitre 8</p></article>
+<article class="card"><p class="num">n° 9</p><p class="txt">Si tu dois rendre service à une bonne amie, assure-toi d’abord que tu ne risques pas ta vie.</p><p class="ch">Chapitre 9</p></article>
+</div>
+<div class="ctrl">
+<button id="prev" type="button" aria-label="Conseil précédent"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12.5 4L6.5 10l6 6"/></svg></button>
+<span id="count" aria-live="polite">1 / 9</span>
+<button id="next" type="button" aria-label="Conseil suivant"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7.5 4l6 6-6 6"/></svg></button>
+</div>
+</div>
+</section>
+
+<style>
+.cast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pc{display:grid;align-content:start;gap:8px;padding:26px 24px 28px;background:var(--moss);border:1px solid var(--line);border-radius:6px}
+.pc svg{width:48px;height:48px;color:var(--sage);margin-bottom:8px}
+.pc h3{font-size:32px}
+.role{font-style:italic;color:var(--sage)}
+@media(max-width:960px){.cast{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cast{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="personnages">
+<div class="wrap">
+<div class="head"><h2>Personnages</h2><p>Au manoir comme dans les bois, chacun garde au moins un secret. Certains en gardent beaucoup plus.</p></div>
+<div class="cast">
+<article class="pc"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 24c6-8 18-11 28-5l8-6v22l-8-6c-10 6-22 3-28-5z"/><circle cx="14" cy="22" r="1.4" fill="currentColor"/><path d="M20 18c2 4 2 8 0 12"/></svg><h3>Mira</h3><p class="role">La princesse, la narratrice</p><p>Fuit les réceptions, vole les pâtisseries de l’équinoxe et salue chaque année le portrait de sa mère disparue. Chez elle, l’humour est une technique de survie.</p></article>
+<article class="pc"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 4l2.5 4v23h-5V8z"/><path d="M15 31h18"/><path d="M24 31v9"/><circle cx="24" cy="42.5" r="2.2"/></svg><h3>Sorel</h3><p class="role">Le fiancé, le plus vieil ami</p><p>Fils d’Accala, patient et désespérément diplomate. Il s’entraîne depuis quelques mois avec les troupes du commandant Alisar et ne se plaint jamais de rien.</p></article>
+<article class="pc"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6h8l-1 9 3 4-1 5H19l-1-5 3-4z"/><path d="M19 24c-3 6-8 12-11 18h32c-3-6-8-12-11-18"/><path d="M11 37c4 2 9 2 13 0s9-2 13 0"/></svg><h3>Accala</h3><p class="role">La belle-mère</p><p>Venue d’Aubeline, toujours droite, gracieuse, un peu monstrueuse. À son arrivée, elle a fait poser des gargouilles sur toutes les tourelles du manoir.</p></article>
+<article class="pc"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 28c0-8 7-14 15-13 5 1 8 4 9 8l6 2-6 2c-2 6-8 9-14 9-6 0-10-3-10-8z"/><path d="M10 28l-6 4"/><circle cx="29" cy="20" r="1.2" fill="currentColor"/><path d="M16 26c4 2 9 2 12-1"/><path d="M20 37v5M25 37v5"/></svg><h3>Pérégrin</h3><p class="role">Le vieux savant</p><p>Inépuisable en anecdotes douteuses et en proverbes inquiétants, comme celui-ci : « Mésange muette au matin, présage de mauvais lendemain. »</p></article>
+<article class="pc"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 44V14a6 6 0 0 1 12 0v24"/><path d="M28 42V18a5 5 0 0 1 10 0v18"/></svg><h3>Minnie</h3><p class="role">La domestique</p><p>Tablier lilas et poigne de tyran : il lui faut quarante-sept épingles pour dompter les boucles de Mira. Ce soir, elle a un rendez-vous galant.</p></article>
+<article class="pc"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5c-9 0-14 8-14 18v20h28V23c0-10-5-18-14-18z"/><path d="M24 14c-5 0-8 5-8 11 0 4 3 7 8 7s8-3 8-7c0-6-3-11-8-11z"/><circle cx="21" cy="24" r="1" fill="currentColor"/><circle cx="27" cy="24" r="1" fill="currentColor"/></svg><h3>L’homme encapuchonné</h3><p class="role">L’inconnu des bois</p><p>Personne ne connaît son nom. Il marche de nuit, fait fuir les loups d’un sifflement et appelle les Belladoniens « les Creux ».</p></article>
+</div>
+</div>
+</section>
+
+<style>
+.alma{background:var(--moss)}
+.entries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
+.entry{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;padding:26px 0;border-top:1px solid var(--line)}
+.entry svg{width:64px;height:64px;color:var(--mist)}
+.entry h3{font-size:27px;margin-bottom:6px}
+.entry p{font-size:16.5px;color:#cdd4e8}
+@media(max-width:960px){.entries{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.entries{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alma" id="belladonia">
+<div class="wrap">
+<div class="head"><h2>Belladonia</h2><p>Ce que le guide recommande de savoir avant de s’aventurer dans le royaume. Et surtout dans ses bois.</p></div>
+<div class="entries">
+<div class="entry"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 32c8-10 22-13 34-6l12-8v28l-12-8c-12 7-26 4-34-6z" stroke-dasharray="3 4"/><circle cx="18" cy="30" r="1.5" fill="currentColor"/><path d="M6 50c6-3 12-3 18 0s12 3 18 0 12-3 16 0"/></svg><div><h3>Les lunécarpes</h3><p>Des poissons capables de se rendre invisibles quand un plus gros les pourchasse. Du moins, c’est ce qu’affirme Pérégrin.</p></div></div>
+<div class="entry"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M32 20v26"/><path d="M32 26c-8-10-22-10-22 0 0 8 10 10 22 4M32 26c8-10 22-10 22 0 0 8-10 10-22 4"/><path d="M32 32c-6 4-14 8-12 14 4 2 10-2 12-8M32 32c6 4 14 8 12 14-4 2-10-2-12-8"/><path d="M32 20c-2-4-5-6-8-6M32 20c2-4 5-6 8-6"/><g fill="currentColor" stroke="none"><circle cx="14" cy="50" r="1"/><circle cx="50" cy="52" r="1"/><circle cx="22" cy="56" r="1"/></g></svg><div><h3>Les papillunes</h3><p>Elles dansent autour des chandeliers et viennent boire la lumière des bougies. Les chasser attire le mauvais œil, surtout pendant les parades de l’équinoxe.</p></div></div>
+<div class="entry"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 22l-7-11 11 6M43 22l7-11-11 6"/><path d="M18 26c0-8 6-12 14-12s14 4 14 12v8c0 8-6 14-14 14s-14-6-14-14z"/><circle cx="26" cy="30" r="2"/><circle cx="38" cy="30" r="2"/><path d="M25 41l2 3 2-3 2 3 2-3 2 3 2-3"/></svg><div><h3>Les gargouilles d’Aubeline</h3><p>Arrivées avec Accala, elles veillent sur chaque tourelle du manoir. Mira évite de croiser leur regard, au cas où elles sauraient pétrifier.</p></div></div>
+<div class="entry"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 58V10"/><path d="M32 14c-6 0-8 6-3 8h3M32 24c6 0 8 6 3 8h-3M32 34c-6 0-8 6-3 8h3"/><path d="M32 52c-8-3-15-1-19 4M32 52c8-3 15-1 19 4M32 50c-6-4-8-8-6-12"/></svg><div><h3>L’Ordre d’Aconit</h3><p>Des fanatiques religieux, selon Sorel. Ce sont pourtant eux qui font circuler des missives sur les attaques à la frontière nord.</p></div></div>
+<div class="entry"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M22 56V18M22 30l-8-8M22 24l9-10M22 38l7-5"/><path d="M6 42h28M16 48h40M8 54h22M38 38h20" stroke-dasharray="6 4"/></svg><div><h3>Le brouillard du nord</h3><p>Près de Valgrise, il se lève d’un coup. Des enfants partis récolter des sylves n’en sont pas revenus, et des troupeaux de dorocs entiers ont été décimés.</p></div></div>
+<div class="entry"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 6v8"/><path d="M26 14h12l4 6v22l-4 6H26l-4-6V20z"/><path d="M22 20h20M22 42h20"/><path d="M32 25c-3 4-3 8 0 10 3-2 3-6 0-10z" fill="currentColor" stroke="none"/></svg><div><h3>La fête de l’équinoxe</h3><p>Elle célèbre la fin de la guerre et ouvre la saison des foires. Ce soir-là, Clairval s’illumine de lanternes. En principe.</p></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.extrait{background:var(--mist);color:var(--ink)}
+.read-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(28px,5vw,72px)}
+.read-side{display:grid;align-content:start;gap:14px}
+.read-side p{color:var(--ink2);font-size:18px;max-width:30ch}
+.read{display:grid;gap:1.1em;max-width:64ch;font-size:clamp(18px,1.6vw,19.5px);line-height:1.65}
+.read p:first-child{font-family:var(--disp);font-style:italic;font-size:1.25em}
+.note{margin-top:.6em;padding-top:1em;border-top:1px solid #b9c2da;font-family:var(--disp);font-style:italic;font-weight:500;font-size:1.2em}
+.extrait .btn{background:var(--ink);color:var(--mist);border-color:var(--ink);justify-self:start}
+@media(max-width:820px){.read-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band extrait" id="extrait">
+<div class="wrap read-grid">
+<div class="read-side">
+<h2>Prologue</h2>
+<p>Le roman s’ouvre dans une forêt, au réveil, au milieu de ce qui ressemble beaucoup à un cimetière.</p>
+<a class="btn" href="https://glyphea.com/works/2658" rel="noopener">Lire la suite sur Glyphea</a>
+</div>
+<div class="read">
+<p>Toujours cette stupide forêt.</p>
+<p>Le parfum des épicéas m’emplit les narines. Debout, Mira. Debout.</p>
+<p>J’étais clouée au sol, allongée au milieu des feuilles rongées par l’hiver. La fraîcheur de la terre humide commençait à imprégner mes vêtements et à me glacer les os. Un étau encerclait ma tête douloureuse. Je m’assis, luttant contre mes muscles endoloris.</p>
+<p>Incapable de me rappeler comment j’avais atterri ici, je jetai une poignée de feuilles mortes et craquelées en grognant. Elles retombèrent autour de moi, tournoyant dans un ballet funèbre.</p>
+<p>La fin de leur valse dévoila un amas de dépouilles humaines. Les cadavres jonchaient le sol aux côtés des tas de feuilles séchées, pourrissant dans des mares de sang coagulé.</p>
+<p>Je me réveillai sur un champ de bataille. Que dis-je ? Ce n’était rien d’autre qu’un monstrueux cimetière. Le chaos avait englouti tous ceux qui s’y trouvaient.</p>
+<p>Des corps gisaient éparpillés, démembrés. D’autres continuaient de brûler au milieu de branches d’arbres en décomposition.</p>
+<p>L’odeur des sapins et des cadavres m’obligea à me couvrir le nez. Des rapaces nécrophages volaient déjà en cercle autour du cimetière. Affamées, les corneilles arrivaient pour festoyer. Leurs croassements résonnaient au sommet des arbres. Certaines descendirent de leur perchoir pour commencer à picorer les corps de mes compagnons. Un traître les avait dénoncés. On avait vendu le refuge. Et ils étaient tous morts.</p>
+<p>J’observai l’un des cadavres. Puis un deuxième. Et encore un, à la recherche d’un visage. Son visage.</p>
+<p>Des doigts effleurèrent ma cheville et je tressaillis.</p>
+<p>Là, à moins d’un mètre de moi, une enfant. Je m’accroupis à côté de la petite âme faiblissante. Ses globes oculaires étaient recouverts d’un voile laiteux et son teint blême était parsemé de sang brun.</p>
+<p>Je posai ma tête contre son torse et sa poitrine cessa de se soulever. Des larmes glissèrent sur son visage. Autour de moi, entre les troncs et les bosquets, la brume envahit les sapins, faisant de moi sa prisonnière.</p>
+<p>Ce silence était anormal. Seul le brouillard rampait entre les branches et, avec lui, une respiration trop lente, trop longue. Quelque chose remua au sol, à quelques pas. Le prédateur avait retrouvé sa proie. La respiration ralentit à nouveau, comme si elle s’apprêtait à attaquer. Puis une douce berceuse vibra dans l’air. Maudite forêt. Maudit brouillard. Cette fois, je ne fuirai pas.</p>
+<p class="note">Note pour trop tard : ne jamais se lancer à la chasse d’un mystérieux meurtrier tapi dans les bois.</p>
+</div>
+</div>
+</section>
+
+<style>
+.end{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:start}
+.end .bio{display:grid;gap:16px;max-width:58ch}
+.panel{display:grid;gap:16px;padding:30px;border:1px solid var(--line);border-radius:6px;background:var(--moss)}
+.insta{display:inline-flex;align-items:center;gap:10px;min-height:44px;justify-self:start;color:var(--mist);font-weight:600;text-underline-offset:4px}
+.insta svg{width:22px;height:22px;flex:none}
+.panel h3{font-size:34px}
+.panel p{color:#cdd4e8}
+.panel .cta{margin-top:4px}
+footer{padding:28px max(5vw,16px) 36px;border-top:1px solid var(--line)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;align-items:baseline;color:var(--sage);font-size:15px}
+.foot b{font:600 24px var(--disp);color:var(--mist)}
+@media(max-width:820px){.end{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="autrice">
+<div class="wrap end">
+<div class="bio">
+<h2>L’autrice</h2>
+<p><em>Ni reine ni bête</em> est le premier roman d’A. B. Nouh. Elle l’écrit depuis plus d’un an : une dark fantasy gothique pour jeunes adultes, avec des bois qui murmurent, un manoir rempli de secrets et une héroïne qui répond à la peur par le sarcasme.</p>
+<p>Elle réalise aussi ses propres couvertures.</p>
+<a class="insta" href="https://www.instagram.com/a_b_nouh/" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>Suivre @a_b_nouh sur Instagram</a>
+</div>
+<div class="panel">
+<h3>Et maintenant ?</h3>
+<p>La suite de l’histoire se lit sur Glyphea. Et en chemin, gardez les conseils de Mira en tête : ils pourraient vous servir plus tôt que prévu.</p>
+<div class="cta"><a class="btn" href="https://glyphea.com/works/2658" rel="noopener">Lire sur Glyphea</a><a class="btn ghost" href="#conseils">Relire les conseils</a></div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="wrap foot">
+<b>Ni reine ni bête</b>
+<span>Petit guide de survie à Belladonia · <a href="https://glyphea.com/works/2658" rel="noopener">Glyphea</a></span>
+<span><a href="https://www.instagram.com/a_b_nouh/" rel="noopener">Instagram</a> · © 2026 A. B. Nouh. Tous droits réservés.</span>
+</div>
+</footer>
+
+<script>
+{
+const deck=document.getElementById('deck');
+const cards=[...deck.querySelectorAll('.card')];
+const cnt=document.getElementById('count');
+const step=()=>cards.length>1?cards[1].offsetLeft-cards[0].offsetLeft:deck.clientWidth;
+const idx=()=>{
+if(deck.scrollLeft+deck.clientWidth>=deck.scrollWidth-4)return cards.length-1;
+return Math.max(0,Math.round(deck.scrollLeft/step()));
+};
+const go=i=>{
+const n=Math.max(0,Math.min(cards.length-1,i));
+deck.scrollTo({left:cards[n].offsetLeft-cards[0].offsetLeft,behavior:'smooth'});
+};
+const upd=()=>{cnt.textContent=(idx()+1)+' / '+cards.length;};
+document.getElementById('prev').addEventListener('click',()=>go(idx()-1));
+document.getElementById('next').addEventListener('click',()=>go(idx()+1));
+deck.addEventListener('keydown',e=>{
+if(e.key==='ArrowRight'){e.preventDefault();go(idx()+1);}
+else if(e.key==='ArrowLeft'){e.preventDefault();go(idx()-1);}
+});
+let raf=0;
+deck.addEventListener('scroll',()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(upd);},{passive:true});
+upd();
+}
+</script>
+</body>
+</html>
